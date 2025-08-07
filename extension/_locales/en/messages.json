@@ -10,5 +10,13 @@
   "short_name": {
     "message": "Ui.Vision",
     "description": "extension short_name"
+  },
+  "popupTitle": {
+    "message": "Ui.Vision IDE",
+    "description": "popup page title"
+  },
+  "toggleLang": {
+    "message": "Switch Language",
+    "description": "button to toggle language"
   }
 }
