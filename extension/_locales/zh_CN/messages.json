@@ -10,5 +10,13 @@
   "short_name": {
     "message": "Ui.Vision",
     "description": "extension short_name"
+  },
+  "popupTitle": {
+    "message": "Ui.Vision 集成环境",
+    "description": "popup page title"
+  },
+  "toggleLang": {
+    "message": "切换语言",
+    "description": "button to toggle language"
   }
 }
